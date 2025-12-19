@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 741df9ab39ea04aeeb125e3de85a1684
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9023170275702909786
+    second: Head
+  - first:
+      213: -4123549714568487465
+    second: Hernan_1
+  - first:
+      213: -2484890870346898148
+    second: Right Arm
+  - first:
+      213: 9190437796844608540
+    second: Torso
+  - first:
+      213: -2087716895656480990
+    second: Left Arm
+  - first:
+      213: 1281186108343237152
+    second: Right Hand
+  - first:
+      213: -5679980122279730733
+    second: Left Hand
+  - first:
+      213: 1724459229008700179
+    second: Right Thigh
+  - first:
+      213: 777959503456464287
+    second: Left Leg
+  - first:
+      213: 3761643249746527426
+    second: Left Thigh
+  - first:
+      213: 1891926503717786324
+    second: Right leg
+  - first:
+      213: -9023170275702909786
+    second: Hernan_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Head
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1547
+        width: 705
+        height: 664
+      alignment: 9
+      pivot: {x: 0.54417914, y: 0.03092883}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a9eef34e12c0437680f98295e6346b9
+      internalID: -9023170275702909786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hernan_1
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1090
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10e84e751c1a340e4a7b1bace947b496
+      internalID: -4123549714568487465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Right Arm
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 970
+        width: 251
+        height: 499
+      alignment: 9
+      pivot: {x: 0.7016445, y: 0.921318}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fd44bdaca8604d5bb6f9d89ee253710
+      internalID: -2484890870346898148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Torso
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 793
+        width: 566
+        height: 720
+      alignment: 9
+      pivot: {x: 0.5550289, y: 0.024153221}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f34c6cd8cda54d3393119737a9550f0
+      internalID: 9190437796844608540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Left Arm
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 993
+        width: 331
+        height: 475
+      alignment: 9
+      pivot: {x: 0.11184701, y: 0.9344092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da2cdf6bdf1af4a4f9444dcf0c441516
+      internalID: -2087716895656480990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Right Hand
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 794
+        width: 156
+        height: 152
+      alignment: 9
+      pivot: {x: 0.30034402, y: 0.73052335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a9483ac274a6410ba8b4c27cdd859c1
+      internalID: 1281186108343237152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Left Hand
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 830
+        width: 146
+        height: 141
+      alignment: 9
+      pivot: {x: 0.2600014, y: 0.5000004}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbe3a64ce934b4928b4066d74a69ef97
+      internalID: -5679980122279730733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Right Thigh
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 199
+        width: 237
+        height: 467
+      alignment: 9
+      pivot: {x: 0.5328548, y: 0.90850383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84dfe4642d85b4f709f6400e8b8bf26c
+      internalID: 1724459229008700179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Left Leg
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 16
+        width: 233
+        height: 365
+      alignment: 9
+      pivot: {x: 0.48329076, y: 0.9799952}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bfdb6af60c9c43b592a98a8e1d2cb61
+      internalID: 777959503456464287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Left Thigh
+      rect:
+        serializedVersion: 2
+        x: 1009
+        y: 377
+        width: 215
+        height: 418
+      alignment: 9
+      pivot: {x: 0.5, y: 0.89119196}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6cb39186cba7405a8eb1c4cc5a3f988
+      internalID: 3761643249746527426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Right leg
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 0
+        width: 243
+        height: 339
+      alignment: 9
+      pivot: {x: 0.51602185, y: 0.9823548}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cec26173668e49c3991be57cf2778f3
+      internalID: 1891926503717786324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hernan_0
+      rect:
+        serializedVersion: 2
+        x: 1380
+        y: 671
+        width: 204
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae385f4f02f8d48e6b1e5d42d754b80b
+      internalID: 8573501119290789399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1622265562e9c4049b641d622e70737e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Head: -9023170275702909786
+      Hernan_0: 8573501119290789399
+      Hernan_1: -4123549714568487465
+      Left Arm: -2087716895656480990
+      Left Hand: -5679980122279730733
+      Left Leg: 777959503456464287
+      Left Thigh: 3761643249746527426
+      Right Arm: -2484890870346898148
+      Right Hand: 1281186108343237152
+      Right Thigh: 1724459229008700179
+      Right leg: 1891926503717786324
+      Torso: 9190437796844608540
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
